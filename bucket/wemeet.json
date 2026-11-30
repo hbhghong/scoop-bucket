@@ -1,0 +1,90 @@
+{
+<<<<<<< Updated upstream
+    "version": "3.49.1.410",
+    "description": "腾讯会议是一款支持多场景、多平台、高清流畅的在线会议软件。",
+    "homepage": "https://meeting.tencent.com",
+=======
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "3.49.2.408",
+    "description": "An efficient and reliable video conferencing service powered by Tencent that is built for collaboration.",
+    "homepage": "https://meeting.tencent.com/",
+>>>>>>> Stashed changes
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://meeting.tencent.com/declare.html"
+    },
+    "architecture": {
+<<<<<<< Updated upstream
+        "32bit": {
+            "url": "https://updatecdn.meeting.qq.com/cos/3ba717fe6c62a37638dca9f54e21c9d8/TencentMeeting_0300000000_3.49.1.410.publish.officialwebsite.exe?sourceforge.net#/dl.7z",
+            "hash": "md5:3ba717fe6c62a37638dca9f54e21c9d8"
+        },
+        "64bit": {
+            "url": "https://updatecdn.meeting.qq.com/cos/b23c1f5388a251ca939d93afe30bf946/TencentMeeting_0300000000_3.49.1.410_x86_64.publish.officialwebsite.exe?sourceforge.net#/dl.7z",
+            "hash": "md5:b23c1f5388a251ca939d93afe30bf946"
+=======
+        "64bit": {
+            "url": "https://updatecdn.meeting.qq.com/cos/da6f8d7a052bd0760f92a919731a0bcb/TencentMeeting_0300000000_3.49.2.408_x86_64.publish.exe?sourceforge.net#/dl.7z",
+            "hash": "629ca7e56e54d48fa0b88e877db118f73028a17b84d729ea763217f03b899abf"
+        },
+        "32bit": {
+            "url": "https://updatecdn.meeting.qq.com/cos/8c338fb861d3fa6257358ac889997409/TencentMeeting_0300000000_3.49.2.408.publish.exe?sourceforge.net#/dl.7z",
+            "hash": "454b3dbc9c7779d340941c14f4eda4bc5b2be5291a05984d8cec4cbb3ada8343"
+>>>>>>> Stashed changes
+        }
+    },
+    "post_install": [
+        "Rename-Item \"$dir\\`$_*_\" \"$dir\\$version\"",
+        "Remove-Item \"$dir\\$*\" -Recurse -Force -ErrorAction SilentlyContinue",
+        "Remove-Item \"$dir\\WeMeetApp_new.exe\", \"$dir\\$version\\WeMeetUninstall.exe\" -Force -ErrorAction SilentlyContinue",
+        "create_startmenu_shortcuts $manifest $original_dir $global $architecture"
+    ],
+    "shortcuts": [
+        [
+            "WeMeetApp.exe",
+            "WeMeet"
+        ]
+    ],
+    "checkver": {
+        "script": [
+            "$uri = 'https://api.github.com/repos/microsoft/winget-pkgs/contents/manifests/t/Tencent/TencentMeeting'",
+            "$prevProgressPreference = $global:ProgressPreference",
+            "$global:ProgressPreference = 'SilentlyContinue'",
+            "$latestVersion = ((Invoke-WebRequest -Uri $uri).Content |",
+            "  ConvertFrom-Json |",
+            "  ForEach-Object { $_.name } |",
+            "  Where-Object { $_ -notmatch '^\\.' } |",
+            "  Sort-Object -Descending { try { [version]$_ } catch {} })[0]",
+            "\"version:$latestVersion\"",
+            "$uri = \"https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/TencentMeeting/$latestVersion/Tencent.TencentMeeting.installer.yaml\"",
+            "$installerInfo = (Invoke-WebRequest -Uri $uri).Content",
+            "$global:ProgressPreference = $prevProgressPreference",
+            "$installerInfo -split '[\\r\\n]+' | ForEach-Object {",
+            "  if ($_ -cmatch '^\\s+InstallerUrl:\\s*https://(.+_x86_64.+)$') {",
+            "    \"url_x64:$($Matches[1])\"",
+            "  } elseif ($_ -cmatch '^\\s+InstallerUrl:\\s*https://(.+)$') {",
+            "    \"url_x86:$($Matches[1])\"",
+            "  }",
+            "}"
+        ],
+        "regex": "^version:(?<version>\\S+)\\s+url_x86:(?<URLX86>\\S+)\\s+url_x64:(?<URLX64>\\S+)$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://$matchURLX64?sourceforge.net#/dl.7z",
+                "hash": {
+                    "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/TencentMeeting/$version/Tencent.TencentMeeting.installer.yaml",
+                    "regex": "- Architecture:\\s*x64[\\s\\S]+?InstallerSha256:\\s*$sha256"
+                }
+            },
+            "32bit": {
+                "url": "https://$matchURLX86?sourceforge.net#/dl.7z",
+                "hash": {
+                    "url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/TencentMeeting/$version/Tencent.TencentMeeting.installer.yaml",
+                    "regex": "- Architecture:\\s*x86[\\s\\S]+?InstallerSha256:\\s*$sha256"
+                }
+            }
+        }
+    }
+}
