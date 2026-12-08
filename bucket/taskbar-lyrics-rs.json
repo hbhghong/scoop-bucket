@@ -27,8 +27,7 @@
   "autoupdate": {
      "architecture": {
        "64bit": {
-         "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v$version/taskbar-lyrics-rs-$version.zip",
-         "extract_dir": "taskbar-lyrics-rs-$version"
+         "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v$version/taskbar-lyrics-rs-$version.zip"
        }
      }
    }
