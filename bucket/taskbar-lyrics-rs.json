@@ -20,7 +20,7 @@
       "$inner = Get-ChildItem $dir -Directory | Select-Object -First 1",
       "Move-Item \"$inner\\*\" $dir -Force",
       "Remove-Item $inner -Recurse -Force"
-    ],
+  ],
   "checkver": {
     "github": "https://github.com/Skit1z/TaskbarLyrics-RS"
   },
