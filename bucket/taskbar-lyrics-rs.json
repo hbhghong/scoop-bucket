@@ -6,10 +6,10 @@
   "architecture": {
     "64bit": {
       "hash": "d5a90d24be4bbc94183cc284cd400f072e391ec3abe00b4889bce1b619480757",
-      "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v1.1.2/taskbar-lyrics-rs-1.1.2.zip"
+      "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v1.1.2/taskbar-lyrics-rs-1.1.2.zip",
+      "extract_dir": "taskbar-lyrics-rs-1.1.2",
     }
   },
-  "extract_dir": "taskbar-lyrics-rs-$version",
   "bin": "taskbar-lyrics-rs.exe",
   "shortcuts": [
     [
@@ -23,7 +23,8 @@
   "autoupdate": {
      "architecture": {
        "64bit": {
-         "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v$version/taskbar-lyrics-rs-$version.zip"
+         "url": "https://github.com/Skit1z/TaskbarLyrics-RS/releases/download/v$version/taskbar-lyrics-rs-$version.zip",
+         "extract_dir": "taskbar-lyrics-rs-$version"
        }
      }
    }
