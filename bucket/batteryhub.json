@@ -1,7 +1,7 @@
 {
     "version": "1.1.4",
     "description": "Battery levels of your wireless mouse, headset, keyboard and controller on the Windows taskbar.",
-    "homepage": "https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor",
+    "homepage": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
     "license": "GPL-3.0-only",
     "notes": [
         "Settings are kept in the registry (HKCU\\Software\\WirelessBattery), so they survive updates.",
@@ -9,7 +9,7 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor/releases/download/v1.1.4/BatteryHub-1.1.4-portable.zip",
+            "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/download/v1.1.4/BatteryHub-1.1.4-portable.zip",
             "hash": "79bf48add45651fe11eaa38f097aeba5cfe369388b57779682641bfccd3e460c"
         }
     },
@@ -21,14 +21,14 @@
         ]
     ],
     "checkver": {
-        "url": "https://git.krisgfx.com/api/v1/repos/krisgfx/Wireless-Device-Battery-Monitor/releases/latest",
+        "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/latest",
         "jsonpath": "$.tag_name",
         "regex": "v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://git.krisgfx.com/krisgfx/Wireless-Device-Battery-Monitor/releases/download/v$version/BatteryHub-$version-portable.zip"
+                "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/releases/download/v$version/BatteryHub-$version-portable.zip"
             }
         },
         "hash": {
