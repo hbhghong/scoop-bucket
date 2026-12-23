@@ -1,5 +1,5 @@
 {
-    "version": "0.3.3",
+    "version": "0.3.5",
     "description": "Lightweight, high-performance Windows app & portable-package launcher built with Rust + GPUI",
     "homepage": "https://github.com/Naza3/Sling",
     "license": {
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Naza3/Sling/releases/download/v0.3.3/sling-v0.3.3-windows-x64-portable.zip",
-            "hash": "3b2a42128777e8ce40a244ecead248ed493e22cd02e8e6fe3797f3b67bb57e0d"
+            "url": "https://github.com/Naza3/Sling/releases/download/v0.3.5/sling-v0.3.5-windows-x64-portable.zip",
+            "hash": "e5c11f7aecf3f711934dd567c8c28295a738cc9e2db772034c07edbcc9dc29f7"
         }
     },
     "bin": "sling.exe",
