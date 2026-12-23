@@ -13,7 +13,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Naza3/Sling/releases/download/v0.3.3/sling-v0.3.3-windows-x64-portable.zip",
-            "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+            "hash": "3b2a42128777e8ce40a244ecead248ed493e22cd02e8e6fe3797f3b67bb57e0d"
         }
     },
     "bin": "sling.exe",
