@@ -1,12 +1,12 @@
 {
-    "version": "2.4.5.133",
+    "version": "2.5.2",
     "description": "Flix - Share files like chatting. Cross-platform LAN file transfer tool for fast sharing between devices.",
     "homepage": "https://flix.center",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Tobiichi-Origuchi/flix-pkg/releases/download/windows-v2.4.5.133/Flix-Windows-portable-2.4.5.133.zip",
-            "hash": "1412afeec4837fcd2deff4b6daf5583c5d09bf5f52a952934cd33a374ed08ede"
+            "url": "https://github.com/Tobiichi-Origuchi/flix-pkg/releases/download/windows-v2.5.2/Flix-Windows-portable-2.5.2.zip",
+            "hash": "c5b399d311b1114df0f9412a6bae0cc2cb5de1c909ed7b778e896d84fbf16b5e"
         }
     },
     "shortcuts": [
