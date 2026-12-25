@@ -1,10 +1,10 @@
 {
-    "version": "0.1.62",
+    "version": "0.1.63",
     "description": "IntelliJ IDEA–style IDE rebuilt in Rust: editor, code insight, debugger, Git, terminal, database and HTTP clients in a fast native app",
     "homepage": "https://github.com/l0ng-ai/openidea",
     "license": "Apache-2.0",
-    "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.62/OpenIDEA_0.1.62_x64-setup.exe",
-    "hash": "9a82cde7ea7882155e6cc2679f4123f328fe6f39decabf5ed4eb61b4b095993f",
+    "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.63/OpenIDEA_0.1.63_x64-setup.exe",
+    "hash": "1ebd5041abb132c99a86f8f89b7301d16736a0c6d25bbce7788db8e235052343",
     "pre_install": [
         "$setup = (Get-Item \"$dir\\*-setup.exe\").FullName",
         "Expand-7zipArchive -Path $setup -DestinationPath \"$dir\" -Removal"
