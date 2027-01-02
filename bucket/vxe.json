@@ -1,0 +1,26 @@
+{
+    "version": "3.7.4",
+    "description": "Windows tray utility to monitor connected wireless device battery levels (mouse, keyboard, headset, and gamepad).",
+    "homepage": "https://github.com/xuexinxs/VXE",
+    "license": "Freeware",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/xuexinxs/VXE/releases/download/v3.7.4/VXE.exe",
+            "hash": "37ed7943d548570d473e1bc48fb3f5df9399baabaccf1f225dd97aa403e77a1d"
+        }
+    },
+    "shortcuts": [
+        [
+            "VXE.exe",
+            "VXE"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/xuexinxs/VXE/releases/download/v$version/VXE.exe"
+            }
+        }
+    }
+}
